@@ -110,3 +110,12 @@ If you have questions about getting setup or just want to say hi, join the [Word
 ## License
 
 WordPress for iOS is an Open Source project covered by the [GNU General Public License version 2](LICENSE).
+
+## Ruby / Bundler Setup (`Gemfile`)
+
+Install Ruby dependencies (see `.ruby-version`) using Bundler before running CocoaPods or Fastlane:
+
+```bash
+bundle install
+bundle exec pod install
+```
